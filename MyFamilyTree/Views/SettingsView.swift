@@ -124,6 +124,15 @@ struct SettingsView: View {
                 }
 
                 Section {
+                    Link(destination: URL(string: "https://arestilabs.com/privacy")!) {
+                        Label(isRussian ? "Конфиденциальность" : "Privacy Policy", systemImage: "hand.raised")
+                    }
+                    Link(destination: URL(string: "https://arestilabs.com/terms")!) {
+                        Label(isRussian ? "Условия использования" : "Terms of Use", systemImage: "doc.text")
+                    }
+                }
+
+                Section {
                     CrossPromoSection(accent: Theme.wine, textColor: .primary, cardFill: Color(.secondarySystemBackground))
                 }
 
